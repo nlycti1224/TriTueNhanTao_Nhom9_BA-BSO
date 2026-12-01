@@ -532,21 +532,21 @@ def main() -> None:
         r.italic = italic
         return p
 
-    cover_line("BM.NCKHSV-06", size=11, bold=True, align=WD_ALIGN_PARAGRAPH.RIGHT, before=0, after=12)
-    cover_line("TRƯỜNG ĐẠI HỌC CÔNG NGHỆ GIAO THÔNG VẬN TẢI", size=14, bold=True, after=3)
-    cover_line("KHOA CÔNG NGHỆ THÔNG TIN", size=14, bold=True, after=4)
-    cover_line("————————————", size=12, after=32)
+    cover_line("BM.NCKHSV-06", size=11, bold=True, align=WD_ALIGN_PARAGRAPH.RIGHT, before=0, after=8)
+    cover_line("TRƯỜNG ĐẠI HỌC CÔNG NGHỆ GIAO THÔNG VẬN TẢI", size=14, bold=True, after=2)
+    cover_line("KHOA CÔNG NGHỆ THÔNG TIN", size=14, bold=True, after=2)
+    cover_line("————————————", size=12, after=20)
 
-    cover_line("BÁO CÁO KẾT QUẢ THỰC HIỆN", size=16, bold=True, after=4)
-    cover_line("ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CẤP TRƯỜNG", size=16, bold=True, after=6)
-    cover_line("NĂM HỌC 2026 – 2027", size=14, bold=True, after=28)
+    cover_line("BÁO CÁO KẾT QUẢ THỰC HIỆN", size=16, bold=True, after=3)
+    cover_line("ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CẤP TRƯỜNG", size=16, bold=True, after=4)
+    cover_line("NĂM HỌC 2026 – 2027", size=14, bold=True, after=20)
 
-    cover_line("Tên đề tài:", size=14, bold=True, after=8)
+    cover_line("Tên đề tài:", size=14, bold=True, after=6)
     cover_line(
         "NGHIÊN CỨU VÀ SO SÁNH HAI THUẬT TOÁN BAT ALGORITHM (BA)\nVÀ BRAIN STORM OPTIMIZATION (BSO) TRONG BÀI TOÁN TỐI ƯU HÓA",
-        size=15, bold=True, after=26
+        size=15, bold=True, after=18
     )
-    cover_line("Mã số: …………………………", size=13, italic=True, after=28)
+    cover_line("Mã số: …………………………", size=13, italic=True, after=18)
 
     # Info block table (borderless, cleanly aligned)
     meta_tbl = doc.add_table(rows=7, cols=2)
@@ -568,15 +568,15 @@ def main() -> None:
         for cell, txt, is_b in [(c0, k, True), (c1, v, ri == 0)]:
             p = cell.paragraphs[0]
             p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-            p.paragraph_format.space_before = Pt(2)
-            p.paragraph_format.space_after = Pt(3)
-            p.paragraph_format.line_spacing = 1.25
+            p.paragraph_format.space_before = Pt(1)
+            p.paragraph_format.space_after = Pt(2)
+            p.paragraph_format.line_spacing = 1.2
             r = p.add_run(txt)
             r.font.name = "Times New Roman"
             r.font.size = Pt(13)
             r.bold = is_b
 
-    cover_line("HÀ NỘI – 2026", size=14, bold=True, before=72, after=0)
+    cover_line("HÀ NỘI – 2026", size=14, bold=True, before=38, after=0)
 
     # ==================== SECTION 1: FRONT MATTER (ROMAN i, ii, iii) ====================
     s1 = doc.add_section(WD_SECTION.NEW_PAGE)
