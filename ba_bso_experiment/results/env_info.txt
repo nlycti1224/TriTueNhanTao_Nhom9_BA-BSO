@@ -1,0 +1,17 @@
+=== MOI TRUONG THUC NGHIEM BA vs BSO (NHOM 9 - 75DCTT26) ===
+OS: Windows-10-10.0.19045-SP0
+CPU: Intel(R) Core(TM) i5-5350U CPU @ 1.80GHz (4 logical processors)
+RAM: 7.9 GB
+Python: 3.12.10
+NumPy: 2.5.5
+Scikit-learn: 1.9.1
+Pandas: 3.1.1
+SciPy: 1.18.1
+Matplotlib: 3.11.2
+Parallel workers: 4 (OMP_NUM_THREADS=1)
+Total wall-clock time (300 runs): 1233.58 s
+
+=== CAU HINH THAM SO CHOT ===
+Dimension D = 30, Seeds R = 30 (1..30)
+BA params: {'pop_size': 30, 'max_evals': 150000, 'f_min': 0.0, 'f_max': 2.0, 'A0': 0.25, 'r0': 0.5, 'alpha': 0.9, 'gamma': 0.9, 'history_step': 1500}
+BSO params: {'pop_size': 30, 'max_evals': 150000, 'n_clusters': 5, 'p_replace_center': 0.2, 'p_one_cluster': 0.8, 'p_one_center': 0.4, 'p_two_centers': 0.5, 'k_slope': 250.0, 'cluster_interval': 25, 'history_step': 1500}

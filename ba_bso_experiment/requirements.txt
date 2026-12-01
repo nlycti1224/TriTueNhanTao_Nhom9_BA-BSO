@@ -2,3 +2,7 @@ numpy
 scikit-learn
 pandas
 matplotlib
+scipy
+openpyxl
+python-docx
+python-pptx
